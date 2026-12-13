@@ -26673,7 +26673,7 @@ cc_prebuilt_library_shared {
                 "libmedia_helper",
                 "libaudioclient",
                 "libaudiobase",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "audioclient-types-aidl-cpp",
                 "android.media.audio.common.types-V6-cpp",
                 "libwfdmmsrc_system",
